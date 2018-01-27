@@ -1,0 +1,1 @@
+The original link link here https://github.com/robbyrussell/oh-my-zsh/wiki/External-Themes
