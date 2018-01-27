@@ -1,0 +1,1 @@
+The original link for Plugins here https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins
