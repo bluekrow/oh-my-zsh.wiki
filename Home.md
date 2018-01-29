@@ -15,4 +15,4 @@
 - We need [Volunteers](https://github.com/robbyrussell/oh-my-zsh/wiki/Volunteers)
 
 ## 
-- [[Articles]] Have you written a blog post/article that mentions Oh My Zsh?
+- [Articles](https://github.com/robbyrussell/oh-my-zsh/wiki/Articles) Have you written a blog post/article that mentions Oh My Zsh?
