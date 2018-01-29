@@ -5,7 +5,7 @@ You can also use Github's search to find `*.zsh-theme` files:
 
 ### Installation
 
-Check out the instructions [here](https://github.com/robbyrussell/oh-my-zsh/wiki/Customization#overriding-and-adding-themes).
+Check out the instructions [here](https://github.com/bluekrow/oh-my-zsh/wiki/Customization#overriding-and-adding-themes).
 
 ---
 
